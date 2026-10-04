@@ -1,0 +1,30 @@
+# Godot generates these on the fly, never commit them
+.godot/
+.import/
+.nomedia
+*.tmp
+
+# Temporary library files locked during runtime (Godot 4.2+)
+~*.dll
+
+# Auto-generated from your localization CSVs
+*.translation
+
+# Keep your signing credentials and export configs local and secret
+export.cfg
+export_credentials.cfg
+
+# Build output folders and binaries
+export/
+builds/
+*.exe
+
+# Uncomment this if you build standalone PCK packs you don't want tracked
+# *.pck
+
+# C# / .NET / Mono leftovers and crash reports
+.mono/
+data_*/
+mono_crash.*.json
+*.csproj
+*.sln

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dhbktir7lr5ai"]
+
+[ext_resource type="Script" uid="uid://joa4olnemhx3" path="res://scripts/automatic_size_for_node3d.gd" id="1_4bsal"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_q5bgi"]
+resource_local_to_scene = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gmfon"]
+resource_local_to_scene = true
+
+[node name="Cube" type="StaticBody3D" unique_id=846693218]
+script = ExtResource("1_4bsal")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1208106770]
+mesh = SubResource("BoxMesh_q5bgi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=422876478]
+shape = SubResource("BoxShape3D_gmfon")

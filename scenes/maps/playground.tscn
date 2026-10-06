@@ -2,12 +2,13 @@
 
 [ext_resource type="Script" uid="uid://joa4olnemhx3" path="res://scripts/automatic_size_for_node3d.gd" id="1_4dhe6"]
 [ext_resource type="PackedScene" uid="uid://dhbktir7lr5ai" path="res://scenes/prefabs/staticbody3d.tscn" id="2_xxtkw"]
+[ext_resource type="PackedScene" uid="uid://cd81457uehoh7" path="res://scenes/prefabs/characterbody3d.tscn" id="3_xxtkw"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_5hicw"]
+[sub_resource type="BoxMesh" id="BoxMesh_xxtkw"]
 resource_local_to_scene = true
 size = Vector3(60, 2, 60)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_xxtkw"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_rddl2"]
 resource_local_to_scene = true
 size = Vector3(60, 2, 60)
 
@@ -19,10 +20,10 @@ script = ExtResource("1_4dhe6")
 size = Vector3(60, 2, 60)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=1339524427]
-mesh = SubResource("BoxMesh_5hicw")
+mesh = SubResource("BoxMesh_xxtkw")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1858634784]
-shape = SubResource("BoxShape3D_xxtkw")
+shape = SubResource("BoxShape3D_rddl2")
 
 [node name="Wall" parent="." unique_id=597749864 instance=ExtResource("2_xxtkw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -29)
@@ -39,3 +40,6 @@ size = Vector3(2, 2, 2)
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=677304378]
 transform = Transform3D(0.70710677, 0.49999994, 0.5, 0, -0.7071068, 0.7071067, 0.70710677, -0.49999994, -0.5, 0, 15, 0)
 shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1359643903 instance=ExtResource("3_xxtkw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 2, 20)

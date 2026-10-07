@@ -1,6 +1,6 @@
-# Godot 3D Project Template
+# Godot Project Template
 
-A clean, modular 3D game architecture template designed and optimized for Godot 4.
+A clean, modular game architecture template designed and optimized for Godot 4.
 
 ## 📁 Directory Structure
 

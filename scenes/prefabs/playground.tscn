@@ -1,29 +1,13 @@
 [gd_scene format=3 uid="uid://olf1lns0kjpg"]
 
-[ext_resource type="Script" uid="uid://joa4olnemhx3" path="res://scripts/automatic_size_for_node3d.gd" id="1_eh8sk"]
-[ext_resource type="PackedScene" uid="uid://dhbktir7lr5ai" path="res://scenes/prefabs/staticbody3d.tscn" id="2_ut7hg"]
-[ext_resource type="PackedScene" uid="uid://c6x1rekqeh4fj" path="res://scenes/players/characterbody3d.tscn" id="3_pt7b6"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_xxtkw"]
-resource_local_to_scene = true
-size = Vector3(60, 2, 60)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_rddl2"]
-resource_local_to_scene = true
-size = Vector3(60, 2, 60)
+[ext_resource type="PackedScene" uid="uid://cd81457uehoh7" path="res://scenes/prefabs/player.tscn" id="2_405tt"]
+[ext_resource type="PackedScene" uid="uid://dhbktir7lr5ai" path="res://scenes/prefabs/cube.tscn" id="2_ut7hg"]
 
 [node name="Main" type="Node" unique_id=258670040]
 
-[node name="Ground" type="StaticBody3D" parent="." unique_id=535320226]
+[node name="Ground" parent="." unique_id=846693218 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
-script = ExtResource("1_eh8sk")
 size = Vector3(60, 2, 60)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=1339524427]
-mesh = SubResource("BoxMesh_xxtkw")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1858634784]
-shape = SubResource("BoxShape3D_rddl2")
 
 [node name="Wall" parent="." unique_id=597749864 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -29)
@@ -41,5 +25,5 @@ size = Vector3(2, 2, 2)
 transform = Transform3D(0.70710677, 0.49999994, 0.5, 0, -0.7071068, 0.7071067, 0.70710677, -0.49999994, -0.5, 0, 15, 0)
 shadow_enabled = true
 
-[node name="Player" parent="." unique_id=1359643903 instance=ExtResource("3_pt7b6")]
+[node name="Player" parent="." unique_id=1359643903 instance=ExtResource("2_405tt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 1, 20)

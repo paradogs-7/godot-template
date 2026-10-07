@@ -1,8 +1,8 @@
 extends CharacterBody3D
 
-@export var SPEED: float = 5.0
+@export var SPEED: float = 9.0
 @export var JUMP_VELOCITY: float = 4.5
-@export var MOUSE_SENSITIVITY: float = 0.003
+@export var MOUSE_SENSITIVITY: float = 0.007
 
 @onready var head: Node3D = $Head
 

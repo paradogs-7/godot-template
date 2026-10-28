@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://cd81457uehoh7" path="res://scenes/prefabs/player.tscn" id="2_405tt"]
 [ext_resource type="PackedScene" uid="uid://dhbktir7lr5ai" path="res://scenes/prefabs/cube.tscn" id="2_ut7hg"]
 
-[node name="Main" type="Node" unique_id=258670040]
+[node name="Main" type="Node3D" unique_id=276432053]
 
 [node name="Ground" parent="." unique_id=846693218 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)

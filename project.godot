@@ -19,13 +19,19 @@ config/description="In this game, your goal is to chase and kick out the creeps!
 run/main_scene="uid://olf1lns0kjpg"
 config/features=PackedStringArray("4.7")
 
+[autoload]
+
+SignalBus="*uid://d1gwkmo1p36t1"
+Util="*uid://brqnpmro2lood"
+SceneManager="*uid://bb6blwvrcc636"
+
 [file_customization]
 
 folder_colors={
 "res://assets/": "red",
 "res://resources/": "gray",
 "res://scenes/": "blue",
-"res://scripts/": "green"
+"res://src/": "green"
 }
 
 [filesystem]

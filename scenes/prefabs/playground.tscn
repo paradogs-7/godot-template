@@ -4,22 +4,28 @@
 
 [node name="Main" type="Node3D" unique_id=276432053]
 
-[node name="Ground" parent="." unique_id=846693218 instance=ExtResource("2_ut7hg")]
+[node name="Systems" type="Node" parent="." unique_id=2125551902]
+
+[node name="World" type="Node3D" parent="." unique_id=424905199]
+
+[node name="Ground" parent="World" unique_id=846693218 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 size = Vector3(60, 2, 60)
 
-[node name="Wall" parent="." unique_id=597749864 instance=ExtResource("2_ut7hg")]
+[node name="Wall" parent="World" unique_id=597749864 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -29)
 size = Vector3(60, 10, 2)
 
-[node name="Wall2" parent="." unique_id=857169263 instance=ExtResource("2_ut7hg")]
+[node name="Wall2" parent="World" unique_id=857169263 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, 5, 0)
 size = Vector3(2, 10, 60)
 
-[node name="Cube" parent="." unique_id=1744468829 instance=ExtResource("2_ut7hg")]
+[node name="Cube" parent="World" unique_id=1744468829 instance=ExtResource("2_ut7hg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1, -9)
 size = Vector3(2, 2, 2)
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=677304378]
-transform = Transform3D(0.70710677, 0.49999994, 0.5, 0, -0.7071068, 0.7071067, 0.70710677, -0.49999994, -0.5, 0, 15, 0)
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="World" unique_id=677304378]
+transform = Transform3D(0.7071068, 0.49999997, 0.50000006, 0, -0.7071069, 0.70710677, 0.7071068, -0.49999997, -0.50000006, 0, 15, 0)
 shadow_enabled = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2059716114]
